@@ -47,12 +47,6 @@ public class SuelasServiceImpl implements SuelasService{
         return (List<Suela>) suelaRepository.findAll();
     }
 
-    /*@Override
-    @Transactional(readOnly = true)
-    public boolean existByName(String name) {
-       return suelaRepository.existByName(name);
-    }*/
-
     @Override
     @Transactional(readOnly = true)
     public Optional<Suela> findById(Long id) {
