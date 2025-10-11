@@ -16,14 +16,18 @@ public class ImagenesCalzado {
     private Long id;
 
     @NotBlank
-    private String name;
+    private String uri;
 
     public ImagenesCalzado() {
     }
 
-    public ImagenesCalzado(Long id, @NotBlank String name) {
+    public ImagenesCalzado(@NotBlank String uri) {
+        this.uri = uri;
+    }
+
+    public ImagenesCalzado(Long id, @NotBlank String uri) {
         this.id = id;
-        this.name = name;
+        this.uri = uri;
     }
 
     public Long getId() {
@@ -34,12 +38,12 @@ public class ImagenesCalzado {
         this.id = id;
     }
 
-    public String getName() {
-        return name;
+    public String getUri() {
+        return uri;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setName(String uri) {
+        this.uri = uri;
     }
 
     @Override
@@ -47,7 +51,7 @@ public class ImagenesCalzado {
         final int prime = 31;
         int result = 1;
         result = prime * result + ((id == null) ? 0 : id.hashCode());
-        result = prime * result + ((name == null) ? 0 : name.hashCode());
+        result = prime * result + ((uri == null) ? 0 : uri.hashCode());
         return result;
     }
 
@@ -65,17 +69,17 @@ public class ImagenesCalzado {
                 return false;
         } else if (!id.equals(other.id))
             return false;
-        if (name == null) {
-            if (other.name != null)
+        if (uri == null) {
+            if (other.uri != null)
                 return false;
-        } else if (!name.equals(other.name))
+        } else if (!uri.equals(other.uri))
             return false;
         return true;
     }
 
     @Override
     public String toString() {
-        return "ImagenesCalzado [id=" + id + ", name=" + name + "]";
+        return "ImagenesCalzado [id=" + id + ", uri=" + uri + "]";
     }
 
 }

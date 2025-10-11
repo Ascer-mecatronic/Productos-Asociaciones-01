@@ -1,15 +1,15 @@
 package com.pruebas.asociaciones.springboot_jpa_relaciones.models.dto;
 
-public class StockSuelasDto {
+public class CantidadRequestDto {
 
     private String name;
 
     private int total;
 
-    public StockSuelasDto() {
+    public CantidadRequestDto() {
     }
 
-    public StockSuelasDto(String name, int total) {
+    public CantidadRequestDto(String name, int total) {
         this.name = name;
         this.total = total;
     }

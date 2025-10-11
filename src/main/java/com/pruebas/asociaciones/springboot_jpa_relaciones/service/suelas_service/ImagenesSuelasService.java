@@ -11,6 +11,6 @@ public interface ImagenesSuelasService {
 
     List<ImagenesSuelas> saveImgSuelas(SuelaRequest suelaRequest);
 
-    int garbageImgSuelas();
+    void garbageImgSuelas();
 
 }

@@ -24,6 +24,10 @@ public class ImagenesSuelas {
         this.uri = uri;
     }
 
+    public ImagenesSuelas(String uri) {
+        this.uri = uri;
+    }
+
     public Long getId() {
         return id;
     }

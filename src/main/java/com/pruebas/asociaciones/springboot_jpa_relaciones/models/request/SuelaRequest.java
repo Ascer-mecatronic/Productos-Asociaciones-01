@@ -7,7 +7,7 @@ import java.util.stream.Collectors;
 
 import org.springframework.web.multipart.MultipartFile;
 
-import com.pruebas.asociaciones.springboot_jpa_relaciones.models.dto.StockSuelasDto;
+import com.pruebas.asociaciones.springboot_jpa_relaciones.models.dto.CantidadRequestDto;
 
 import jakarta.validation.constraints.Size;
 
@@ -158,9 +158,9 @@ public class SuelaRequest {
         this.cantidad = cantidad;
     }
 
-    public List<StockSuelasDto> getListStockDto(){
-        List<StockSuelasDto> stockDto = Arrays.asList(this.getCantidad()).stream().map(c -> 
-        new StockSuelasDto(c.split("\\.")[0], Integer.parseInt(c.split("\\.")[1]))
+    public List<CantidadRequestDto> getListStockDto(){
+        List<CantidadRequestDto> stockDto = Arrays.asList(this.getCantidad()).stream().map(c -> 
+        new CantidadRequestDto(c.split("\\.")[0], Integer.parseInt(c.split("\\.")[1]))
         ).collect(Collectors.toList());
         return stockDto;
     }
